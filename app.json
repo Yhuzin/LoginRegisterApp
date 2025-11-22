@@ -1,0 +1,38 @@
+{
+  "expo": {
+    "name": "Shanchai App",
+    "slug": "LoginRegisterFinalsAct",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/shanchai.jpg",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/shanchai.jpg",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true,
+      "package": "com.eugencosme.LoginRegisterFinalsAct"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-sqlite"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "b9a09c2e-75cc-4646-9c96-f480e1c8e23a"
+      }
+    }
+  }
+}
